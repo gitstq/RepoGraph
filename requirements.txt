@@ -1,0 +1,3 @@
+# Core dependencies (none required - zero-dependency tool)
+# Optional: rich for enhanced terminal output
+rich>=13.0
